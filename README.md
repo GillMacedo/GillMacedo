@@ -83,6 +83,7 @@ These work on your local CSV files.
 | [overselect](https://github.com/GillMacedo/overselect) | Finds Kubernetes Services, PodDisruptionBudgets and workload selectors that match the pods of more than one workload, from manifests or Helm output | Skill |
 | [toomanypings](https://github.com/GillMacedo/toomanypings) | Finds grpc-go client keepalive settings that the server answers with GOAWAY too_many_pings, by reading Go source. | Skill |
 | [toomanyclients](https://github.com/GillMacedo/toomanyclients) | Checks that Go services' Postgres pools fit max_connections across Kubernetes replicas, HPA maximums and rollouts, from source and manifests | Skill |
+| [waitedon](https://github.com/GillMacedo/waitedon) | Reads a Go execution trace as text: lock, channel and network waits by call site, CPU starvation, GC pauses and slow tasks | Skill |
 
 ### Claude Code
 
