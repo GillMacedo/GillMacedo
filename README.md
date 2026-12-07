@@ -85,6 +85,7 @@ These work on your local CSV files.
 | [toomanyclients](https://github.com/GillMacedo/toomanyclients) | Checks that Go services' Postgres pools fit max_connections across Kubernetes replicas, HPA maximums and rollouts, from source and manifests | Skill |
 | [waitedon](https://github.com/GillMacedo/waitedon) | Reads a Go execution trace as text: lock, channel and network waits by call site, CPU starvation, GC pauses and slow tasks | Skill |
 | [testinprod](https://github.com/GillMacedo/testinprod) | Finds testing, testify, gomock, Testcontainers and test helpers linked into Go production binaries, with the import chain and the file to change. | Skill |
+| [panicsift](https://github.com/GillMacedo/panicsift) | Finds and groups Go panics, fatal errors and silent net/http recovered panics in Kubernetes and CI logs, with code location, pods and times. | Skill |
 
 ### Claude Code
 
