@@ -88,6 +88,7 @@ These work on your local CSV files.
 | [panicsift](https://github.com/GillMacedo/panicsift) | Finds and groups Go panics, fatal errors and silent net/http recovered panics in Kubernetes and CI logs, with code location, pods and times. | Skill |
 | [replacedrift](https://github.com/GillMacedo/replacedrift) | Finds go.mod replace directives that keep Go dependencies older than other modules require, stopped applying, or do nothing | Skill |
 | [tooldrag](https://github.com/GillMacedo/tooldrag) | Finds Go dependencies that tool directives and tools.go raise in your binaries, and modules in go.mod only for tools | Skill |
+| [promvet](https://github.com/GillMacedo/promvet) | Finds Prometheus client_golang metrics in Go code that panic on label mismatches or duplicate names, or never reach /metrics | Skill |
 
 ### Claude Code
 
