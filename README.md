@@ -89,6 +89,7 @@ These work on your local CSV files.
 | [replacedrift](https://github.com/GillMacedo/replacedrift) | Finds go.mod replace directives that keep Go dependencies older than other modules require, stopped applying, or do nothing | Skill |
 | [tooldrag](https://github.com/GillMacedo/tooldrag) | Finds Go dependencies that tool directives and tools.go raise in your binaries, and modules in go.mod only for tools | Skill |
 | [promvet](https://github.com/GillMacedo/promvet) | Finds Prometheus client_golang metrics in Go code that panic on label mismatches or duplicate names, or never reach /metrics | Skill |
+| [muxclash](https://github.com/GillMacedo/muxclash) | Finds Go ServeMux routes that panic at startup, including ones behind a flag or added by a dependency, plus dead legacy routes and empty PathValue names | Skill |
 
 ### Claude Code
 
