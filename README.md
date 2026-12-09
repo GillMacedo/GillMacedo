@@ -90,6 +90,7 @@ These work on your local CSV files.
 | [tooldrag](https://github.com/GillMacedo/tooldrag) | Finds Go dependencies that tool directives and tools.go raise in your binaries, and modules in go.mod only for tools | Skill |
 | [promvet](https://github.com/GillMacedo/promvet) | Finds Prometheus client_golang metrics in Go code that panic on label mismatches or duplicate names, or never reach /metrics | Skill |
 | [muxclash](https://github.com/GillMacedo/muxclash) | Finds Go ServeMux routes that panic at startup, including ones behind a flag or added by a dependency, plus dead legacy routes and empty PathValue names | Skill |
+| [quotagap](https://github.com/GillMacedo/quotagap) | Checks Kubernetes manifests against a namespace's ResourceQuota and LimitRange before deploy, without a cluster | Skill |
 
 ### Claude Code
 
