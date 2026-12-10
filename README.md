@@ -93,6 +93,7 @@ These work on your local CSV files.
 | [quotagap](https://github.com/GillMacedo/quotagap) | Checks Kubernetes manifests against a namespace's ResourceQuota and LimitRange before deploy, without a cluster | Skill |
 | [genstale](https://github.com/GillMacedo/genstale) | Finds Go generated code (protobuf, gRPC, stringer, deepcopy) that no longer matches its source, without running the generators | Skill |
 | [gostrain](https://github.com/GillMacedo/gostrain) | Reads /metrics scrapes of a Go service and reports GC thrashing, goroutine leaks, CPU at GOMAXPROCS and memory outside the heap | Skill |
+| [keygap](https://github.com/GillMacedo/keygap) | Finds ConfigMap and Secret keys, names, namespaces and subPaths in rendered Kubernetes manifests that would stop pods from starting | Skill |
 
 ### Claude Code
 
