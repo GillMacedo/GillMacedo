@@ -94,6 +94,7 @@ These work on your local CSV files.
 | [genstale](https://github.com/GillMacedo/genstale) | Finds Go generated code (protobuf, gRPC, stringer, deepcopy) that no longer matches its source, without running the generators | Skill |
 | [gostrain](https://github.com/GillMacedo/gostrain) | Reads /metrics scrapes of a Go service and reports GC thrashing, goroutine leaks, CPU at GOMAXPROCS and memory outside the heap | Skill |
 | [keygap](https://github.com/GillMacedo/keygap) | Finds ConfigMap and Secret keys, names, namespaces and subPaths in rendered Kubernetes manifests that would stop pods from starting | Skill |
+| [jsonv2diff](https://github.com/GillMacedo/jsonv2diff) | Compares encoding/json and encoding/json/v2 on your real JSON payloads and Go types, and names the v1 option behind each difference. | Skill |
 
 ### Claude Code
 
