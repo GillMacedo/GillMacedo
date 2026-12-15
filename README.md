@@ -97,6 +97,7 @@ These work on your local CSV files.
 | [jsonv2diff](https://github.com/GillMacedo/jsonv2diff) | Compares encoding/json and encoding/json/v2 on your real JSON payloads and Go types, and names the v1 option behind each difference. | Skill |
 | [nonrootgap](https://github.com/GillMacedo/nonrootgap) | Finds containers kubelet will refuse under runAsNonRoot, from rendered manifests plus Dockerfiles or image configs | Skill |
 | [fixturegap](https://github.com/GillMacedo/fixturegap) | Finds Go testdata files no test opens or embeds: orphaned golden files, table cases a glob stopped matching, files a Walk filter skips. | Skill |
+| [writecut](https://github.com/GillMacedo/writecut) | Finds Go SSE, NDJSON, proxy and MCP handlers that an http.Server WriteTimeout or TimeoutHandler cuts off | Skill |
 
 ### Claude Code
 
