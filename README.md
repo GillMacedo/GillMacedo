@@ -100,6 +100,7 @@ These work on your local CSV files.
 | [writecut](https://github.com/GillMacedo/writecut) | Finds Go SSE, NDJSON, proxy and MCP handlers that an http.Server WriteTimeout or TimeoutHandler cuts off | Skill |
 | [scaleclash](https://github.com/GillMacedo/scaleclash) | Finds Kubernetes workloads that set spec.replicas under an HPA or KEDA ScaledObject, so every kubectl apply or Helm upgrade resets the count | Skill |
 | [annogap](https://github.com/GillMacedo/annogap) | Finds Kubernetes annotations in a place where nothing reads them, such as pod annotations on a Deployment or Helm hooks in a pod template | Skill |
+| [tracesplit](https://github.com/GillMacedo/tracesplit) | Finds where OpenTelemetry traces split between Go services: missing propagator, uninstrumented HTTP and gRPC clients and servers, lost request context | Skill |
 
 ### Claude Code
 
