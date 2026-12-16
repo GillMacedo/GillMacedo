@@ -99,6 +99,7 @@ These work on your local CSV files.
 | [fixturegap](https://github.com/GillMacedo/fixturegap) | Finds Go testdata files no test opens or embeds: orphaned golden files, table cases a glob stopped matching, files a Walk filter skips. | Skill |
 | [writecut](https://github.com/GillMacedo/writecut) | Finds Go SSE, NDJSON, proxy and MCP handlers that an http.Server WriteTimeout or TimeoutHandler cuts off | Skill |
 | [scaleclash](https://github.com/GillMacedo/scaleclash) | Finds Kubernetes workloads that set spec.replicas under an HPA or KEDA ScaledObject, so every kubectl apply or Helm upgrade resets the count | Skill |
+| [annogap](https://github.com/GillMacedo/annogap) | Finds Kubernetes annotations in a place where nothing reads them, such as pod annotations on a Deployment or Helm hooks in a pod template | Skill |
 
 ### Claude Code
 
