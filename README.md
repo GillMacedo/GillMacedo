@@ -102,6 +102,7 @@ These work on your local CSV files.
 | [annogap](https://github.com/GillMacedo/annogap) | Finds Kubernetes annotations in a place where nothing reads them, such as pod annotations on a Deployment or Helm hooks in a pod template | Skill |
 | [tracesplit](https://github.com/GillMacedo/tracesplit) | Finds where OpenTelemetry traces split between Go services: missing propagator, uninstrumented HTTP and gRPC clients and servers, lost request context | Skill |
 | [pkgclash](https://github.com/GillMacedo/pkgclash) | Finds the Go package whose tests break another package's tests when go test ./... runs them at the same time, with a reproduce command | Skill |
+| [whyreran](https://github.com/GillMacedo/whyreran) | Explains why go test ran tests again instead of (cached): compares two runs and names the changed file time, content, env var or flag. | Skill |
 
 ### Claude Code
 
