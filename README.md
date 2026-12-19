@@ -105,6 +105,7 @@ These work on your local CSV files.
 | [whyreran](https://github.com/GillMacedo/whyreran) | Explains why go test ran tests again instead of (cached): compares two runs and names the changed file time, content, env var or flag. | Skill |
 | [schedsift](https://github.com/GillMacedo/schedsift) | Reads Go schedtrace and gctrace output and reports CPU saturation, GOMAXPROCS above the CPU limit, thread pile-ups and GC trouble | Skill |
 | [logclash](https://github.com/GillMacedo/logclash) | Finds Go slog and zap log keys logged with different JSON types, which cause Elasticsearch and OpenSearch mapping conflicts | Skill |
+| [govulndiff](https://github.com/GillMacedo/govulndiff) | Compares govulncheck reports for a base branch and a PR and lists the Go vulnerabilities the change makes reachable or fixes | Skill |
 
 ### Claude Code
 
